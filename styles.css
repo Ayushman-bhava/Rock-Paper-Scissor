@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.scoreContainer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.playerContainer {
+    width: 180px;
+    font-size: 30px;
+    text-align: center;
+    border: 2px solid #000;
+}
+
+.score {
+    font-size: 60px;
+    border-top: 1px solid #000;
+}
+
+i {
+    font-size: 25px;
+}
+
+.display {
+    padding: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+}
+
+.display div {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+}
+
+.choiceContainer {
+    text-align: center;
+    font-size: 40px;
+}
+
+.choiceContainer button {
+    cursor: pointer;
+    margin: 10px;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+#scissorIcon {
+    transform: rotate(90deg);
+}

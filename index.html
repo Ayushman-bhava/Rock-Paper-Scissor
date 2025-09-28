@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="./styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+</head>
+
+<body>
+    <section class="scoreContainer">
+        <div class="playerContainer">
+            <h3>Player</h3>
+            <div class="score" id="playerScoreDisplay">0</div>
+        </div>
+        <div><i>VS</i></div>
+        <div class="playerContainer">
+            <h3>Computer</h3>
+            <div class="score" id="computerScoreDisplay">0</div>
+        </div>
+    </section>
+    <section class="display">
+        <div id="playerDisplay"></div>
+        <div id="computerDisplay"></div>
+    </section>
+    <hr>
+    <section class="choiceContainer">
+        <h5>Choose One</h5>
+        <div>
+            <button id="rockBtn"><img src="images/rock.svg" alt="Rock" width="150"></button>
+            <button id="paperBtn"><img src="images/paper.svg" alt="Paper" width="150"></button>
+            <button id="scissorBtn"><img src="images/scissor.svg" alt="Scissor" width="150" id="scissorIcon"></button>
+        </div>
+    </section>
+    <script src="./script.js"></script>
+</body>
+
+</html>
