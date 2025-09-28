@@ -73,11 +73,23 @@ function game(Choice) {
 
 //rock:0 paper:1 scissor:2
 rockBtn.addEventListener('click', () => {
-    game(0)
+    playerDisplay.textContent = 'Wait...'
+    computerDisplay.textContent = 'Wait...'
+    setTimeout(()=>{
+        game(0)
+    },1500)
 })
 paperBtn.addEventListener('click', () => {
-    game(1)
+    playerDisplay.textContent = 'Wait...'
+    computerDisplay.textContent = 'Wait...'
+    setTimeout(()=>{
+        game(1)
+    },1500)
 })
 scissorBtn.addEventListener('click', () => {
-    game(2)
+    playerDisplay.textContent = 'Wait...'
+    computerDisplay.textContent = 'Wait...'
+    setTimeout(()=>{
+        game(2)
+    },1500)
 })
